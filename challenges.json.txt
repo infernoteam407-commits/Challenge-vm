@@ -1,0 +1,148 @@
+{
+  "challenges": {
+    "network_security": {
+      "challenge_01": {
+        "id": "NET-01",
+        "name": "Nmap Scanning",
+        "points": 50,
+        "difficulty": "Easy",
+        "flag": "FLAG{nmap_service_discovery_expert}"
+      },
+      "challenge_02": {
+        "id": "NET-02",
+        "name": "Banner Grabbing",
+        "points": 50,
+        "difficulty": "Easy",
+        "flag": "FLAG{banner_grabbing_and_recon_master}"
+      },
+      "challenge_03": {
+        "id": "NET-03",
+        "name": "Wireshark Packet Sniffing",
+        "points": 75,
+        "difficulty": "Medium",
+        "flag": "FLAG{wireshark_cleartext_credentials_leak}"
+      },
+      "challenge_04": {
+        "id": "NET-04",
+        "name": "SSH Brute Forcing",
+        "points": 75,
+        "difficulty": "Medium",
+        "flag": "FLAG{ssh_brute_force_success_pass}"
+      },
+      "challenge_05": {
+        "id": "NET-05",
+        "name": "FTP Exploitation",
+        "points": 50,
+        "difficulty": "Easy",
+        "flag": "FLAG{ftp_anonymous_access_configured}"
+      },
+      "challenge_06": {
+        "id": "NET-06",
+        "name": "ARP Spoofing / MITM",
+        "points": 100,
+        "difficulty": "Hard",
+        "flag": "FLAG{arp_poisoning_mitm_captured}"
+      },
+      "challenge_07": {
+        "id": "NET-07",
+        "name": "Firewall Evasion",
+        "points": 100,
+        "difficulty": "Hard",
+        "flag": "FLAG{firewall_evaded_via_fragments}"
+      },
+      "challenge_08": {
+        "id": "NET-08",
+        "name": "Wi-Fi WPA2 Cracking",
+        "points": 75,
+        "difficulty": "Medium",
+        "flag": "FLAG{wpa2_handshake_cracked_successfully}"
+      },
+      "challenge_09": {
+        "id": "NET-09",
+        "name": "DNS Reconnaissance",
+        "points": 75,
+        "difficulty": "Medium",
+        "flag": "FLAG{dns_zone_transfer_vulnerability}"
+      },
+      "challenge_10": {
+        "id": "NET-10",
+        "name": "OS Fingerprinting",
+        "points": 50,
+        "difficulty": "Easy",
+        "flag": "FLAG{os_fingerprinting_precision}"
+      }
+    },
+    "web_security": {
+      "challenge_11": {
+        "id": "WEB-11",
+        "name": "SQL Injection",
+        "points": 50,
+        "difficulty": "Easy",
+        "flag": "FLAG{sqli_authentication_bypassed}"
+      },
+      "challenge_12": {
+        "id": "WEB-12",
+        "name": "Cross-Site Scripting - XSS",
+        "points": 50,
+        "difficulty": "Easy",
+        "flag": "FLAG{stored_xss_cookie_stealer}"
+      },
+      "challenge_13": {
+        "id": "WEB-13",
+        "name": "Local File Inclusion - LFI",
+        "points": 75,
+        "difficulty": "Medium",
+        "flag": "FLAG{lfi_etc_passwd_read}"
+      },
+      "challenge_14": {
+        "id": "WEB-14",
+        "name": "Arbitrary File Upload",
+        "points": 100,
+        "difficulty": "Hard",
+        "flag": "FLAG{unrestricted_file_upload_shell}"
+      },
+      "challenge_15": {
+        "id": "WEB-15",
+        "name": "Broken Authentication",
+        "points": 50,
+        "difficulty": "Easy",
+        "flag": "FLAG{cookie_manipulation_admin_privs}"
+      },
+      "challenge_16": {
+        "id": "WEB-16",
+        "name": "Open Redirect",
+        "points": 50,
+        "difficulty": "Easy",
+        "flag": "FLAG{open_redirect_vulnerability_validated}"
+      },
+      "challenge_17": {
+        "id": "WEB-17",
+        "name": "Command Injection",
+        "points": 100,
+        "difficulty": "Hard",
+        "flag": "FLAG{command_injection_rce_achieved}"
+      },
+      "challenge_18": {
+        "id": "WEB-18",
+        "name": "Directory Traversal",
+        "points": 75,
+        "difficulty": "Medium",
+        "flag": "FLAG{directory_brute_forcing_discovered}"
+      },
+      "challenge_19": {
+        "id": "WEB-19",
+        "name": "Captcha Bypass",
+        "points": 75,
+        "difficulty": "Medium",
+        "flag": "FLAG{captcha_bypass_session_fixation}"
+      },
+      "challenge_20": {
+        "id": "WEB-20",
+        "name": "Web Brute Force",
+        "points": 75,
+        "difficulty": "Medium",
+        "flag": "FLAG{web_brute_force_login_success}"
+      }
+    }
+  }
+}
